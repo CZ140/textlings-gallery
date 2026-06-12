@@ -1,6 +1,6 @@
 # Textlings Gallery
 
-The community catalog of [Textlings](https://github.com/CZ140/Character_AI)
+The community catalog of [Textlings](https://github.com/CZ140/textlings)
 character packs. This repo holds exactly one machine-read file —
 [`index.json`](index.json) — which the app's Gallery screen fetches **only
 when you open it**. Pack zips live in *your* repo's GitHub Releases; this
@@ -10,7 +10,7 @@ index just points at them.
 
 1. Build your pack in Textlings: open a group chat → export-as-pack button
    (or hand-assemble a zip per the
-   [pack format](https://github.com/CZ140/Character_AI/blob/main/docs/DISTRIBUTION.md)).
+   [pack format](https://github.com/CZ140/textlings/blob/main/PACK_FORMAT.md)).
 2. Publish the zip as a **GitHub Release asset** on your own repo.
 3. Open a PR appending one entry to `index.json`:
 
